@@ -1,0 +1,7 @@
+# Roblox
+*.rbxl
+*.rbxlx
+
+# OS
+.DS_Store
+Thumbs.db
